@@ -73,7 +73,7 @@ Drapeaux : `sensible` = affaire délicate (mœurs, violences, présomption d'inn
 - [Maximilien de Robespierre](https://www.wikidata.org/wiki/Q44197) (133 wikis)
 - [Sophia Loren](https://www.wikidata.org/wiki/Q43252) (133 wikis)
 - [Pol Pot](https://www.wikidata.org/wiki/Q39464) (132 wikis)
-- [Soekarno](https://www.wikidata.org/wiki/Q76127) (129 wikis)
+- [Soekarno](https://www.wikidata.org/wiki/Q76127) (130 wikis)
 - [Emma Goldman](https://www.wikidata.org/wiki/Q79969) (128 wikis)
 - [Russell Crowe](https://www.wikidata.org/wiki/Q129817) (125 wikis)
 - [Mikheil Saakachvili](https://www.wikidata.org/wiki/Q43330) (121 wikis)
@@ -86,7 +86,7 @@ Drapeaux : `sensible` = affaire délicate (mœurs, violences, présomption d'inn
 - [Liu Xiaobo](https://www.wikidata.org/wiki/Q41617) (117 wikis)
 - [Sheikh Hasina](https://www.wikidata.org/wiki/Q52183) (114 wikis)
 - [Q48259](https://www.wikidata.org/wiki/Q48259) (113 wikis)
-- [Paris Hilton](https://www.wikidata.org/wiki/Q47899) (112 wikis)
+- [Q47899](https://www.wikidata.org/wiki/Q47899) (112 wikis)
 - [Hermann Göring](https://www.wikidata.org/wiki/Q47906) (111 wikis)
 - [Pablo Escobar](https://www.wikidata.org/wiki/Q187447) (110 wikis)
 - [Gotthold Ephraim Lessing](https://www.wikidata.org/wiki/Q34628) (108 wikis)
@@ -101,11 +101,11 @@ Drapeaux : `sensible` = affaire délicate (mœurs, violences, présomption d'inn
 - [Chuck Berry](https://www.wikidata.org/wiki/Q5921) (99 wikis)
 - [Guillaume d'Ockham](https://www.wikidata.org/wiki/Q43936) (98 wikis)
 - [O. Henry](https://www.wikidata.org/wiki/Q172788) (96 wikis)
+- [Kim Dae-jung](https://www.wikidata.org/wiki/Q45785) (96 wikis)
 - [Charles Manson](https://www.wikidata.org/wiki/Q485508) (95 wikis)
-- [Kim Dae-jung](https://www.wikidata.org/wiki/Q45785) (95 wikis)
 - [Daniel Ortega](https://www.wikidata.org/wiki/Q57402) (95 wikis)
-- [Adolf Eichmann](https://www.wikidata.org/wiki/Q28085) (94 wikis)
 - [Omar el-Béchir](https://www.wikidata.org/wiki/Q57265) (94 wikis)
+- [Adolf Eichmann](https://www.wikidata.org/wiki/Q28085) (94 wikis)
 - [Dr. Dre](https://www.wikidata.org/wiki/Q6078) (94 wikis)
 - [Zulfikar Alî Bhutto](https://www.wikidata.org/wiki/Q131355) (93 wikis)
 - [Radovan Karadžić](https://www.wikidata.org/wiki/Q123923) (92 wikis)
@@ -113,10 +113,10 @@ Drapeaux : `sensible` = affaire délicate (mœurs, violences, présomption d'inn
 - [José Rizal](https://www.wikidata.org/wiki/Q1500) (91 wikis)
 - [Mata Hari](https://www.wikidata.org/wiki/Q82180) (91 wikis)
 - [Yoon Suk-yeol](https://www.wikidata.org/wiki/Q16090635) (91 wikis)
+- [Hideki Tōjō](https://www.wikidata.org/wiki/Q160847) (90 wikis)
 - [R. Kelly](https://www.wikidata.org/wiki/Q273055) (90 wikis)
 - [Anders Behring Breivik](https://www.wikidata.org/wiki/Q44220) (89 wikis)
 - [Evgueni Prigojine](https://www.wikidata.org/wiki/Q20850503) (89 wikis)
-- [Hideki Tōjō](https://www.wikidata.org/wiki/Q160847) (89 wikis)
 
 ## Toutes les entrées gardées
 
@@ -131,7 +131,7 @@ Drapeaux : `sensible` = affaire délicate (mœurs, violences, présomption d'inn
 | Isabelle Balkany | Condamné | Confirmé par Wikidata | détournement de fonds (2020) |  |
 | Bernard Tapie | Condamné | Confirmé par Wikipédia FR (absent de Wikidata) | — |  |
 | Jean-Marie Le Pen | Condamné | Confirmé par Wikidata | voie de fait (1998) ; incitation à la haine raciale (2005) |  |
-| Éric Zemmour | Condamné | Confirmé par Wikidata | incitation à la haine raciale (2022) ; incitation à la haine raciale (2018) ; incitation à la haine raciale (2011) ; injure (2024) ; injure (2024) ; incitation à la haine raciale (2024) |  |
+| Éric Zemmour | Condamné | Confirmé par Wikidata | incitation à la haine raciale (2022) ; incitation à la haine raciale (2018) ; incitation à la haine raciale (2011) ; injure (2024) ; injure (2024) ; incitation à la haine raciale (2024) ; contestation de crime contre l'humanité (2026) |  |
 | Alain Carignon | Condamné | Confirmé par Wikidata | abus de biens sociaux (1996) ; subornation de témoin (1996) ; corruption (1996) ; abus de biens sociaux (1999) ; faux (1999) |  |
 | Henri Emmanuelli | Condamné | Confirmé par Wikipédia FR (absent de Wikidata) | — |  |
 | Claude Guéant | Condamné | Confirmé par Wikidata | détournement de fonds (2017) ; favoritisme (2022) |  |
