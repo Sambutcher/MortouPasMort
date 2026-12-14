@@ -57,7 +57,7 @@ Drapeaux : `sensible` = affaire délicate (mœurs, violences, présomption d'inn
 
 ## Suggestions : personnes très connues que Wikidata dit condamnées, absentes de la liste
 
-- [Jésus-Christ](https://www.wikidata.org/wiki/Q302) (347 wikis)
+- [Jésus-Christ](https://www.wikidata.org/wiki/Q302) (348 wikis)
 - [Donald Trump](https://www.wikidata.org/wiki/Q22686) (340 wikis)
 - [Lénine](https://www.wikidata.org/wiki/Q1394) (297 wikis)
 - [Léon Tolstoï](https://www.wikidata.org/wiki/Q7243) (283 wikis)
@@ -90,13 +90,13 @@ Drapeaux : `sensible` = affaire délicate (mœurs, violences, présomption d'inn
 - [Hermann Göring](https://www.wikidata.org/wiki/Q47906) (111 wikis)
 - [Pablo Escobar](https://www.wikidata.org/wiki/Q187447) (110 wikis)
 - [Gotthold Ephraim Lessing](https://www.wikidata.org/wiki/Q34628) (108 wikis)
-- [Jan Hus](https://www.wikidata.org/wiki/Q43977) (106 wikis)
 - [Park Geun-hye](https://www.wikidata.org/wiki/Q138048) (106 wikis)
+- [Jan Hus](https://www.wikidata.org/wiki/Q43977) (106 wikis)
 - [George Soros](https://www.wikidata.org/wiki/Q12908) (105 wikis)
 - [Jacob Zuma](https://www.wikidata.org/wiki/Q57282) (104 wikis)
 - [Imelda Marcos](https://www.wikidata.org/wiki/Q285536) (103 wikis)
+- [Gavrilo Princip](https://www.wikidata.org/wiki/Q80492) (100 wikis)
 - [James Brown](https://www.wikidata.org/wiki/Q5950) (100 wikis)
-- [Gavrilo Princip](https://www.wikidata.org/wiki/Q80492) (99 wikis)
 - [Mark Wahlberg](https://www.wikidata.org/wiki/Q164119) (99 wikis)
 - [Chuck Berry](https://www.wikidata.org/wiki/Q5921) (99 wikis)
 - [Guillaume d'Ockham](https://www.wikidata.org/wiki/Q43936) (98 wikis)
